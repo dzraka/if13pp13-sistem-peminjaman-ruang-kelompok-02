@@ -31,5 +31,45 @@ class UserSeeder extends Seeder
             'nip' => null,
             'department' => 'informatika',
         ]);
+
+        User::factory()->create([
+            'name' => 'Mochamad Dzaki Raka Maulana',
+            'email' => 'mochamad.maulana232@student.uisi.ac.id',
+            'password' => 'password',
+            'role' => 'mahasiswa',
+            'nim' => '3012310016',
+            'nip' => null,
+            'department' => 'informatika',
+        ]);
+
+        User::factory()->create([
+            'name' => 'Rio Octavian Mangembulude',
+            'email' => 'rio.mangembulude23@student.uisi.ac.id',
+            'password' => 'password',
+            'role' => 'mahasiswa',
+            'nim' => '3012310037',
+            'nip' => null,
+            'department' => 'informatika',
+        ]);
+
+        User::factory()->create([
+            'name' => 'Nabila Rana Pradipta',
+            'email' => 'nabila.pradipta23@student.uisi.ac.id',
+            'password' => 'password',
+            'role' => 'mahasiswa',
+            'nim' => '3012310028',
+            'nip' => null,
+            'department' => 'informatika',
+        ]);
+
+        User::factory()->create([
+            'name' => 'Nasywa Zahrainda Syafana',
+            'email' => 'nasywa.syafana23@student.uisi.ac.id',
+            'password' => 'password',
+            'role' => 'mahasiswa',
+            'nim' => '3012310030',
+            'nip' => null,
+            'department' => 'informatika',
+        ]);
     }
 }
